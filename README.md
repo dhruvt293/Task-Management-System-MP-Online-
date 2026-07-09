@@ -8,6 +8,9 @@ A full-stack web application built with React, Node.js, Express, and MongoDB to 
 - **Database:** MongoDB
 - **Deployment:** Ready for Vercel
 
+  <img width="1892" height="917" alt="image" src="https://github.com/user-attachments/assets/48489ea4-1df2-4988-8d89-7652bb874ebd" />
+
+
 ## Folder Structure
 ```
 task-management/
